@@ -1,0 +1,1 @@
+PS1='$(tput setaf 166)\u$(tput setaf 014)@\h$(tput setaf 027)-IN-$(tput setaf 190)\W|\t$(tput sgr0)  -> \n'  
